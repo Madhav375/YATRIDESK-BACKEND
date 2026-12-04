@@ -1,3 +1,4 @@
+
 require('dotenv').config();
 
 const required = ['MONGO_URI', 'JWT_SECRET'];
@@ -17,4 +18,8 @@ module.exports = {
   jwtExpiresIn: process.env.JWT_EXPIRES_IN || '7d',
   clientUrl: process.env.CLIENT_URL || 'http://localhost:5173',
   showResetLink: process.env.SHOW_RESET_LINK === 'true',
+
+  // Razorpay configuration
+  razorpayKeyId: process.env.RAZORPAY_KEY_ID,
+  razorpayKeySecret: process.env.RAZORPAY_KEY_SECRET,
 };
